@@ -6,7 +6,11 @@ export default {
     "./src/**/*.{js,ts,jsx,tsx,mdx}"
   ],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        'custom-cyan': '#34d5eb',
+      },
+    },
   },
   plugins: [],
 };

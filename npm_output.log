@@ -1,0 +1,23 @@
+
+> test123@0.1.0 dev
+> next dev
+
+⚠ Port 3000 is in use by an unknown process, using available port 3001 instead.
+▲ Next.js 16.1.1 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://192.168.0.2:3001
+
+✓ Sta⨯ ./app/page.tsx:105:1
+Parsing ecmascript source code failed
+[0m [90m 103 |[39m         newSnake[33m.[39munshift(head)[33m;[39m
+ [90m 104 |[39m
+[31m[1m>[22m[39m[90m 105 |[39m [33m.[39m
+ [90m     |[39m [31m[1m^[22m[39m
+ [90m 106 |[39m [33m.[39m
+ [90m 107 |[39m [33m.[39m
+ [90m 108 |[39m [33m.[39m[0m
+
+Expression expected
+
+
+ GET / 500 in 421ms (compile: 240ms, render: 181ms)
